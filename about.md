@@ -9,10 +9,13 @@ I'm **Yuri Braz**, a security architect with 15+ years in the field, the last fi
 
 Inside the same organization I've owned **four distinct technical domains** — application security, cloud security, vulnerability and exposure management, and pipeline security with cloud IAM governance — after coming up through networking, data center, cryptography and Kubernetes. That breadth is deliberate, not accidental: security architecture that actually holds gets written by someone who has owned each layer it has to stitch together.
 
+Today I am responsible for security architecture: I advise projects and write the standards other teams reuse, with a growing focus on **AI agents, MCP and non-human identities**.
+
 If there's a thesis behind my choices, it's this: **as security operations get automated by AI, value migrates toward architecture, judgment, and the strategic communication of risk** — the three things no pipeline replaces.
 
 ## Focus areas
 
+- **AI agent & MCP security** — agent identity, delegation through token exchange (OAuth 2.0), authorization as code, prompt injection containment.
 - **Architecture & governance** — reference architectures, threat modeling (STRIDE), Zero Trust (NIST 800-207), ISO 27001, NIST CSF, MITRE ATT&CK, arc42, ATAM.
 - **Cloud security** — AWS, Azure, GCP, OCI and Huawei Cloud: secure landing zones, CSPM, CIEM, SCPs, multicloud governance.
 - **Identity & access** — IAM, non-human identity (NHI) governance, least privilege, permission boundaries, OIDC/OAuth 2.0, workload identity (SPIFFE/SPIRE).

@@ -9,10 +9,13 @@ Sou **Yuri Braz**, arquiteto de segurança da informação. São mais de 15 anos
 
 Dentro da mesma organização já fui dono de **quatro domínios técnicos distintos** — segurança de aplicações, segurança em nuvem, gestão de vulnerabilidades e exposição, e segurança de pipelines com governança de IAM em nuvem —, depois de vir de redes, data center, criptografia e Kubernetes. Essa amplitude é o ponto, não um acidente de percurso: arquitetura de segurança que se sustenta é escrita por quem já foi dono de cada camada que ela precisa costurar.
 
+Hoje respondo pela arquitetura de segurança: consultoria a projetos e padrões que outros times reaproveitam, com foco crescente em **agentes de IA, MCP e identidades não humanas**.
+
 Se há uma tese por trás das minhas escolhas, é esta: **à medida que a operação de segurança vai sendo automatizada por IA, o valor migra para arquitetura, julgamento e comunicação estratégica de risco** — as três coisas que nenhum pipeline substitui.
 
 ## Onde atuo
 
+- **Segurança de agentes de IA e MCP** — identidade do agente, delegação por token exchange (OAuth 2.0), autorização como código, contenção de injeção de prompt.
 - **Arquitetura e governança** — arquiteturas de referência, threat modeling (STRIDE), Zero Trust (NIST 800-207), ISO 27001, NIST CSF, MITRE ATT&CK, arc42, ATAM.
 - **Segurança em nuvem** — AWS, Azure, GCP, OCI e Huawei Cloud: landing zones seguras, CSPM, CIEM, SCPs e governança multicloud.
 - **Identidade e acesso** — IAM, governança de identidades não humanas (NHI), least privilege, permission boundaries, OIDC/OAuth 2.0, identidade de workload (SPIFFE/SPIRE).
