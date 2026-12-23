@@ -33,7 +33,7 @@ Fora da segurança, escrevo sobre filosofia, formação e o ofício de pensar co
 
 - **CISSP** — ISC² · **PMP** — PMI
 - **Subject Matter Expert da ISC² (2024)** — convidado para revisar e desenvolver itens de exames globais de certificação, incluindo o CISSP.
-- Pós-graduação em **Engenharia de Machine Learning** (FIAP) · MBA em **Gestão de Projetos** (FGV).
+- Pós-graduação em **Engenharia de Machine Learning** (FIAP, disciplinas concluídas em 2025) · MBA em **Gestão de Projetos** (FGV).
 
 ## Comunicação segura via GPG
 

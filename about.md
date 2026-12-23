@@ -35,7 +35,7 @@ Most posts on this site are in Portuguese.
 
 - **CISSP** — ISC² · **PMP** — PMI
 - **Subject Matter Expert for ISC² (2024)** — invited to review and develop items for global certification exams, including the CISSP.
-- Post-graduate specialization in **Machine Learning Engineering** (FIAP) · MBA in **Project Management** (FGV).
+- Post-graduate specialization in **Machine Learning Engineering** (FIAP, coursework completed in 2025) · MBA in **Project Management** (FGV).
 
 ## Secure contact via GPG
 
