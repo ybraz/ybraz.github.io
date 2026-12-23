@@ -28,7 +28,7 @@ Fora da segurança, escrevo sobre filosofia, formação e o ofício de pensar co
 
 ## Credenciais
 
-- **CISSP** — ISC² · **CRISC** — ISACA · **PMP** — PMI
+- **CISSP** — ISC² · **PMP** — PMI
 - **Subject Matter Expert da ISC²** — convidado para revisar e desenvolver itens de exames globais de certificação, incluindo o CISSP.
 - Pós-graduação em **Engenharia de Machine Learning** (FIAP) · MBA em **Gestão de Projetos** (FGV).
 

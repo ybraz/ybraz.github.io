@@ -30,7 +30,7 @@ Most posts on this site are in Portuguese.
 
 ## Credentials
 
-- **CISSP** — ISC² · **CRISC** — ISACA · **PMP** — PMI
+- **CISSP** — ISC² · **PMP** — PMI
 - **Subject Matter Expert for ISC²** — invited to review and develop items for global certification exams, including the CISSP.
 - Post-graduate specialization in **Machine Learning Engineering** (FIAP) · MBA in **Project Management** (FGV).
 
