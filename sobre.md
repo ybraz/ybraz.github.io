@@ -9,7 +9,7 @@ Sou **Yuri Braz**, arquiteto de segurança da informação. São mais de 15 anos
 
 Dentro da mesma organização já fui dono de **quatro domínios técnicos distintos** — segurança de aplicações, segurança em nuvem, gestão de vulnerabilidades e exposição, e segurança de pipelines com governança de IAM em nuvem —, depois de vir de redes, data center, criptografia e Kubernetes. Essa amplitude é o ponto, não um acidente de percurso: arquitetura de segurança que se sustenta é escrita por quem já foi dono de cada camada que ela precisa costurar.
 
-Hoje respondo pela arquitetura de segurança: consultoria a projetos e padrões que outros times reaproveitam, com foco crescente em **agentes de IA, MCP e identidades não humanas**.
+Hoje sou SME de arquitetura de segurança, com atuação transversal às squads: consultoria a projetos e padrões que outros times reaproveitam, com foco crescente em **agentes de IA, MCP e identidades não humanas**.
 
 Se há uma tese por trás das minhas escolhas, é esta: **à medida que a operação de segurança vai sendo automatizada por IA, o valor migra para arquitetura, julgamento e comunicação estratégica de risco** — as três coisas que nenhum pipeline substitui.
 
@@ -32,7 +32,7 @@ Fora da segurança, escrevo sobre filosofia, formação e o ofício de pensar co
 ## Credenciais
 
 - **CISSP** — ISC² · **PMP** — PMI
-- **Subject Matter Expert da ISC²** — convidado para revisar e desenvolver itens de exames globais de certificação, incluindo o CISSP.
+- **Subject Matter Expert da ISC² (2024)** — convidado para revisar e desenvolver itens de exames globais de certificação, incluindo o CISSP.
 - Pós-graduação em **Engenharia de Machine Learning** (FIAP) · MBA em **Gestão de Projetos** (FGV).
 
 ## Comunicação segura via GPG

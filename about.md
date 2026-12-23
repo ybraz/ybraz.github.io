@@ -9,7 +9,7 @@ I'm **Yuri Braz**, a security architect with 15+ years in the field, the last fi
 
 Inside the same organization I've owned **four distinct technical domains** — application security, cloud security, vulnerability and exposure management, and pipeline security with cloud IAM governance — after coming up through networking, data center, cryptography and Kubernetes. That breadth is deliberate, not accidental: security architecture that actually holds gets written by someone who has owned each layer it has to stitch together.
 
-Today I am responsible for security architecture: I advise projects and write the standards other teams reuse, with a growing focus on **AI agents, MCP and non-human identities**.
+Today I am a security architecture SME working across squads: I advise projects and write the standards other teams reuse, with a growing focus on **AI agents, MCP and non-human identities**.
 
 If there's a thesis behind my choices, it's this: **as security operations get automated by AI, value migrates toward architecture, judgment, and the strategic communication of risk** — the three things no pipeline replaces.
 
@@ -34,7 +34,7 @@ Most posts on this site are in Portuguese.
 ## Credentials
 
 - **CISSP** — ISC² · **PMP** — PMI
-- **Subject Matter Expert for ISC²** — invited to review and develop items for global certification exams, including the CISSP.
+- **Subject Matter Expert for ISC² (2024)** — invited to review and develop items for global certification exams, including the CISSP.
 - Post-graduate specialization in **Machine Learning Engineering** (FIAP) · MBA in **Project Management** (FGV).
 
 ## Secure contact via GPG
